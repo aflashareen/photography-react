@@ -4,6 +4,8 @@ import { Photo, Label, Reveal } from './ui'
 import { SectionHead } from './Portfolio'
 import { images, services, testimonials, faqs } from '../data'
 
+
+
 export function About() {
   return (
     <section id="about" className="grid items-center gap-12 px-[4vw] py-[16vh] md:grid-cols-[5fr_6fr] md:gap-[8vw]">

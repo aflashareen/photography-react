@@ -1,5 +1,5 @@
 import { Photo, Label, Reveal } from './ui'
-import { works, stories } from '../data'
+import { images, works, stories } from '../data'
 
 export function SectionHead({ index, title, right }) {
   return (

@@ -16,6 +16,10 @@ export const nav = [
   { label: 'FAQ', href: '#faq' },
   { label: 'Enquire', href: '#contact' },
 ]
+export const images = {
+  portrait: { src: '/images/img2.jpg', alt: 'The photographer', focus: 'center' },
+  bleed: { src: '/images/img6.jpg', alt: 'Wedding moment', focus: 'center' },
+}
 export const works = [
   { src: '/images/img2.jpg', caption: 'Aisha & Rahul', ratio: '3/4', tone: 'char', cls: 'md:col-start-1 md:col-span-5' },
   { src: '/images/img1.jpg', caption: 'Golden hour, Wayanad', ratio: '4/5', tone: 'taupe', cls: 'md:col-start-7 md:col-span-6 md:mt-[14vh]' },
